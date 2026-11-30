@@ -26,8 +26,8 @@
       "Refresh": 5000,
       "Entities": [
         "binary_sensor.pessoas_escada",
-        "binary_sensor.pessoas_cozinha_cave",
-        "binary_sensor.pessoas_na_salinha",
+        "binary_sensor.human_presence_sensor_occupancy",
+        "binary_sensor.pessoas_na_salinha_radar_presence",
         "binary_sensor.pessoas_na_oficina",
         "binary_sensor.pessoas_sala"
       ]
@@ -245,7 +245,7 @@
         },
         {
           "Type": "DrawHAButton",
-          "entity": "binary_sensor.pessoas_cozinha_cave",
+          "entity": "binary_sensor.human_presence_sensor_occupancy",
           "X": 122,
           "Y": 202,
           "Width": 114,
@@ -264,7 +264,7 @@
         },
         {
           "Type": "DrawHAButton",
-          "entity": "binary_sensor.pessoas_na_salinha",
+          "entity": "binary_sensor.pessoas_na_salinha_radar_presence",
           "X": 4,
           "Y": 240,
           "Width": 114,
