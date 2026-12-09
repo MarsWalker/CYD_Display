@@ -81,7 +81,8 @@
           "NegativeColor": "Green",
           "SecondSource": "tomada_s1bw",
           "SecondColor": "SkyBlue",
-          "MinScale": 1000
+          "MinScale": 1000,
+          "WindowMinutes": 10
         },
         {
           "Type": "DrawText",
