@@ -16,6 +16,13 @@
       "Refresh": 2000
     },
     {
+      "Type": "Power",
+      "Id": "tomada_s1bw",
+      "Entity": "sensor.tomada_s1bw_power",
+      "Unit": "W",
+      "Refresh": 2000
+    },
+    {
       "Type": "DHT11",
       "Id": "interior",
       "Pin": 27,
@@ -42,25 +49,39 @@
           "Color": "White"
         },
         {
-          "Type": "DrawPowerGraph",
-          "Source": "casa",
+          "Type": "DrawText",
           "X": 10,
-          "Y": 76,
-          "Width": 220,
-          "Height": 160,
-          "Background": "0x0861",
-          "PositiveColor": "Yellow",
-          "NegativeColor": "Green"
+          "Y": 73,
+          "Suffix": " W",
+          "Font": 2,
+          "Color": "SkyBlue",
+          "PositiveColor": "SkyBlue",
+          "NegativeColor": "SkyBlue",
+          "Text": "power:tomada_s1bw"
         },
         {
           "Type": "DrawText",
-          "X": 10,
-          "Y": 241,
-          "Prefix": "Casa: ",
+          "X": 125,
+          "Y": 73,
+          "Prefix": "C: ",
           "Suffix": " W",
-          "Font": 4,
+          "Font": 2,
           "Color": "White",
           "Text": "power:casa"
+        },
+        {
+          "Type": "DrawPowerGraph",
+          "Source": "casa",
+          "X": 10,
+          "Y": 95,
+          "Width": 220,
+          "Height": 141,
+          "Background": "0x0861",
+          "PositiveColor": "Yellow",
+          "NegativeColor": "Green",
+          "SecondSource": "tomada_s1bw",
+          "SecondColor": "SkyBlue",
+          "MinScale": 1000
         },
         {
           "Type": "DrawText",
